@@ -1,0 +1,3 @@
+<Project Sdk="Microsoft.NET.Sdk">
+<PropertyGroup><TargetFramework>net10.0-windows</TargetFramework><UseWPF>true</UseWPF><OutputType>Exe</OutputType><RuntimeIdentifier>win-x64</RuntimeIdentifier><NuGetAudit>false</NuGetAudit><ImplicitUsings>enable</ImplicitUsings></PropertyGroup>
+<ItemGroup><ProjectReference Include="../TokenPulse/TokenPulse.csproj" /></ItemGroup></Project>
